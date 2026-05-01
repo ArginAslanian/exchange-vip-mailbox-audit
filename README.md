@@ -24,3 +24,6 @@ Open PowerShell and run the script with your admin UPN:
    .\vip-mailbox-audit-script.ps1 -Username admin@yourtenant.onmicrosoft.com
    ```
 The script will automatically generate a timestamped .csv file in the exact same folder where you ran the script.
+
+<img width="1080" height="219" alt="CSV Report" src="https://github.com/user-attachments/assets/c731f5e9-b72d-492b-b3a0-6944b134da6b" />
+
